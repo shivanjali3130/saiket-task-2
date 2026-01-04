@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-utensils"></i>
+                <span>OUR MENU-RESTAURANT</span>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#about">ABOUT</a></li>
+                    <li><a href="#menu">MENU</a></li>
+                    <li><a href="#contact">CONTACT</a></li>
+                </ul>
+            </nav>
+            <div class="icons">
+                <i class="fas fa-search" id="search-btn"></i>
+                <i class="fas fa-receipt" id="receipt-btn"></i>
+                <i class="fas fa-user" id="user-btn"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h1 class="page-title">Welcome to Our Restaurant</h1>
+            <p class="page-subtitle">Experience the best dining with us!</p>
+        </div>
+    </main>
+
+    <div class="product-grid">
+    <div class="product-card visible" data-category="starter">
+    <div class="product-image">
+        <img src="images/product1.png" alt="Fresh Garden Salad" />    
+        <div class="badge new">NEW</div>
+    </div>
+    <div class="product-info">
+        <h3 class="product-title">Fresh Garden Salad</h3>
+        <p class="product-description">Mixed greens, cherry tomatoes, cucumbers, and our signature dressing</p>
+        <div class="product-price">₹180</div>
+        <div class="product-actions">
+            <div class="quantity-selector">
+                <button class="quantity-btn" onclick="changeQuantity(this, -1)">-</button>
+                <input type="number" class="quantity-input" value="1" min="1">
+                <button class="quantity-btn" onclick="changeQuantity(this, 1)">+</button>
+            </div>
+            <button class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+    <div class="product-card visible" data-category="starter">
+    <div class="product-image">
+        <img src="images/product2.png" alt="Cheese Platter" />  
+    </div>
+    <div class="product-info">
+        <h3 class="product-title">Cheese Platter</h3>
+        <p class="product-description">Assorted artisanal cheeses with crackers and honey</p>
+        <div class="product-price">₹450</div>
+        <div class="product-actions">
+            <div class="quantity-selector">
+                <button class="quantity-btn" onclick="changeQuantity(this, -1)">-</button>
+                <input type="number" class="quantity-input" value="1" min="1">
+                <button class="quantity-btn" onclick="changeQuantity(this, 1)">+</button>
+            </div>
+            <button class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+    <div class="product-card visible" data-category="starter">
+    <div class="product-image">
+        <img src="images/product3.png" alt="Crispy Corn Delight" />  
+    </div>
+    <div class="product-info">
+        <h3 class="product-title">Crispy Corn Delight</h3>
+        <p class="product-description">Golden fried sweet corn kernels tossed with aromatic spices, crunchy onions, bell peppers, and a hint of garlic — perfectly crispy, flavorful, and addictive. A crowd-favorite starter that's spicy, tangy, and totally irresistible!</p>
+        <div class="product-price">₹150</div>
+        <div class="product-actions">
+            <div class="quantity-selector">
+                <button class="quantity-btn" onclick="changeQuantity(this, -1)">-</button>
+                <input type="number" class="quantity-input" value="1" min="1">
+                <button class="quantity-btn" onclick="changeQuantity(this, 1)">+</button>
+            </div>
+            <button class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+        </div>
+    </div>
+</div>
+    <div class="product-card visible" data-category="veg-starter">
+    <div class="product-image">
+        <img src="images/product4.png" alt="Hara Bhara Kebab" />  
+    </div>
+    <div class="product-info">
+        <h3 class="product-title">Hara Bhara Kebab</h3>
+        <p class="product-description">A healthy and flavorful vegetarian kebab made with a nutritious mix of spinach, green peas, and potatoes, blended with aromatic spices and shallow-fried to perfection. These vibrant green patties are crispy on the outside and soft inside — a delicious start to any meal!</p>
+        <div class="product-price">₹150</div>
+        <div class="product-actions">
+            <div class="quantity-selector">
+                <button class="quantity-btn" onclick="changeQuantity(this, -1)">-</button>
+                <input type="number" class="quantity-input" value="1" min="1">
+                <button class="quantity-btn" onclick="changeQuantity(this, 1)">+</button>
+            </div>
+            <button class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+        </div>
+    </div>
+</div>
+    </div>
+
+</body>
+</html>
